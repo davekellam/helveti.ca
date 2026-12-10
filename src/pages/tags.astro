@@ -1,0 +1,24 @@
+---
+import Base from '../layouts/Base.astro'
+import { posts, tags, tagHref } from '../lib/content'
+---
+
+<Base title="Tags" description="Browse Helveti.ca by tag.">
+  <div class="page">
+    <p class="eyebrow">{tags.length} tags · {posts.length} posts</p>
+    <h1 class="page-title">Tags</h1>
+    <p class="deck">Every tag used across the archive, most used first.</p>
+
+    <ul class="tag-cloud">
+      {
+        tags.map((tag) => (
+          <li>
+            <a class="tag" href={tagHref(tag.slug)}>
+              {tag.name} <span class="tag-count">{tag.count}</span>
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+  </div>
+</Base>

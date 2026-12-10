@@ -1,0 +1,66 @@
+---
+import Base from '../layouts/Base.astro'
+import { posts, tags, tagHref } from '../lib/content'
+import { formatDate, formatYear, isoDate } from '../lib/format'
+
+const years = new Map<string, typeof posts>()
+for (const post of posts) {
+  const year = formatYear(post.publishedAt)
+  const group = years.get(year) ?? []
+  group.push(post)
+  years.set(year, group)
+}
+
+const newest = posts[0]
+const oldest = posts[posts.length - 1]
+const span =
+  newest && oldest
+    ? formatYear(newest.publishedAt) === formatYear(oldest.publishedAt)
+      ? formatYear(newest.publishedAt)
+      : `${formatYear(oldest.publishedAt)}–${formatYear(newest.publishedAt)}`
+    : ''
+---
+
+<Base>
+  <div class="page">
+    <p class="eyebrow">{posts.length} posts · {span}</p>
+    <h1 class="page-title">Helvetica ephemera</h1>
+    <p class="deck">
+      Icons, letterforms and assorted Helvetica sightings, archived from the original
+      Helveti.ca Tumblr.
+    </p>
+
+    {
+      [...years].map(([year, group]) => (
+        <section aria-labelledby={`year-${year}`}>
+          <h2 class="year" id={`year-${year}`}>
+            {year}
+          </h2>
+          <ol class="posts">
+            {group.map((post) => (
+              <li>
+                <a href={post.path}>
+                  <time datetime={isoDate(post.publishedAt)}>{formatDate(post.publishedAt)}</time>
+                  <span class="title">{post.title}</span>
+                </a>
+              </li>
+            ))}
+          </ol>
+        </section>
+      ))
+    }
+
+    <h2 class="section-head" id="tags">Tags</h2>
+    <ul class="tag-cloud" aria-labelledby="tags">
+      {
+        tags.map((tag) => (
+          <li>
+            <a class="tag" href={tagHref(tag.slug)}>
+              {tag.name} <span class="tag-count">{tag.count}</span>
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+  </div>
+</Base>

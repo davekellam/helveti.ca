@@ -1,0 +1,92 @@
+---
+import Base from '../layouts/Base.astro'
+import { posts, firstImage, tagSlug, type Post } from '../lib/content'
+import { markdownToHtml } from '../lib/markdown'
+import { formatDate, isoDate } from '../lib/format'
+
+export function getStaticPaths() {
+  return posts.map((post, index) => ({
+    params: { path: post.path.replace(/^\//, '') },
+    props: {
+      post,
+      newer: posts[index - 1],
+      older: posts[index + 1],
+    },
+  }))
+}
+
+interface Props {
+  post: Post
+  newer?: Post
+  older?: Post
+}
+
+const { post, newer, older } = Astro.props
+const html = markdownToHtml(post.content.text, post.title)
+const image = firstImage(post)
+const description = post.description || post.textContent
+---
+
+<Base
+  title={post.title}
+  description={description}
+  documentUri={post.uri}
+  image={image}
+  type="article"
+  publishedAt={post.publishedAt}
+>
+  <div class="page">
+    <article>
+      <header class="post-header">
+        <h1 class="post-title">{post.title}</h1>
+        <p class="post-date">
+          <time datetime={isoDate(post.publishedAt)}>{formatDate(post.publishedAt)}</time>
+        </p>
+        {
+          post.tags.length > 0 && (
+            <ul class="tags">
+              {post.tags.map((tag) => (
+                <li>
+                  <a class="tag" href={`/tags/${tagSlug(tag)}`}>
+                    {tag}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          )
+        }
+      </header>
+
+      <div class="post-body prose" set:html={html} />
+
+      <footer class="post-footer">
+        <p class="record-link">
+          Record: <a href={`https://pdsls.dev/${post.uri}`}>{post.uri}</a>
+        </p>
+
+        <nav class="pager" aria-label="More posts">
+          {
+            newer ? (
+              <a class="pager-link" href={newer.path} rel="prev">
+                <span class="pager-label">Newer</span>
+                <span class="pager-title">{newer.title}</span>
+              </a>
+            ) : (
+              <span class="pager-spacer" />
+            )
+          }
+          {
+            older ? (
+              <a class="pager-link next" href={older.path} rel="next">
+                <span class="pager-label">Older</span>
+                <span class="pager-title">{older.title}</span>
+              </a>
+            ) : (
+              <span class="pager-spacer" />
+            )
+          }
+        </nav>
+      </footer>
+    </article>
+  </div>
+</Base>

@@ -1,0 +1,61 @@
+---
+import Base from '../../layouts/Base.astro'
+import { postsForTag, tagHref, tags, type Tag } from '../../lib/content'
+import { formatDate, isoDate } from '../../lib/format'
+
+export function getStaticPaths() {
+  return tags.map((tag) => ({
+    params: { tag: tag.slug },
+    props: { tag },
+  }))
+}
+
+interface Props {
+  tag: Tag
+}
+
+const { tag } = Astro.props
+const tagged = postsForTag(tag.slug)
+---
+
+<Base
+  title={`Tagged “${tag.name}”`}
+  description={`${tagged.length} ${tagged.length === 1 ? 'post' : 'posts'} tagged “${tag.name}” on Helveti.ca.`}
+>
+  <div class="page">
+    <p class="eyebrow">
+      <a href="/tags">Tags</a> · {tagged.length}
+      {tagged.length === 1 ? 'post' : 'posts'}
+    </p>
+    <h1 class="page-title">“{tag.name}”</h1>
+
+    <ol class="posts">
+      {
+        tagged.map((post) => (
+          <li>
+            <a href={post.path}>
+              <time datetime={isoDate(post.publishedAt)}>{formatDate(post.publishedAt)}</time>
+              <span class="title">{post.title}</span>
+            </a>
+          </li>
+        ))
+      }
+    </ol>
+
+    <h2 class="section-head">Other tags</h2>
+    <ul class="tag-cloud">
+      {
+        tags
+          .filter((other) => other.slug !== tag.slug)
+          .slice(0, 24)
+          .map((other) => (
+            <li>
+              <a class="tag" href={tagHref(other.slug)}>
+                {other.name} <span class="tag-count">{other.count}</span>
+              </a>
+            </li>
+          ))
+      }
+    </ul>
+  </div>
+</Base>

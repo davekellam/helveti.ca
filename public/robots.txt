@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://helveti.ca/sitemap-index.xml

@@ -1,0 +1,7 @@
+# Old Tumblr URLs. Order matters: Cloudflare uses the first matching rule.
+/post/:id/*  /posts/post/:id  301
+/post/:id  /posts/post/:id  301
+/tagged/:tag/*  /tags/:tag  301
+/tagged/:tag  /tags/:tag  301
+/page/:page  /  301
+/archive  /  301
