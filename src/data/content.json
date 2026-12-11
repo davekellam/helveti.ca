@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-10T16:58:02.446Z",
+  "fetchedAt": "2026-12-11T01:22:18.502Z",
   "publication": {
     "uri": "at://did:plc:kmzzlt5ohimetvnfima6dwx4/site.standard.publication/3n4dcjrhnxk26",
     "url": "https://helveti.ca",
@@ -30,7 +30,12 @@
       "textContent": "Give ‘em Helvetica t-shirt by WORDS BRAND",
       "content": {
         "$type": "site.standard.content.markdown",
-        "text": "[](http://wordsbrand.com/v-neck-t-shirts/give-em-helvetica-typography-v-neck-t-shirts/ )\n                                                                                          [Give ‘em Helvetica t-shirt](http://wordsbrand.com/v-neck-t-shirts/give-em-helvetica-typography-v-neck-t-shirts/) by WORDS BRAND"
+        "text": "![Give ‘em Helvetica t-shirt by WORDS BRAND](/media/bafkreifbyh6eu53w3muads3kygmnhqqj3l4knekwedsidtk3272qh6utwi.jpg)\n\n[](http://wordsbrand.com/v-neck-t-shirts/give-em-helvetica-typography-v-neck-t-shirts/ )\n                                                                                          [Give ‘em Helvetica t-shirt](http://wordsbrand.com/v-neck-t-shirts/give-em-helvetica-typography-v-neck-t-shirts/) by WORDS BRAND"
+      },
+      "coverImage": {
+        "url": "/media/bafkreifbyh6eu53w3muads3kygmnhqqj3l4knekwedsidtk3272qh6utwi.jpg",
+        "mimeType": "image/jpeg",
+        "size": 34805
       }
     },
     {
@@ -68,7 +73,12 @@
       "textContent": "NYC’s New Maps Orient You Like A GPS Monotype created a new version of Helvetica (famously used in NYC’s subway stops) called Neue Helvetica DOT. Its most easily noted distinction would be its rounded dot, an obvious play on words that references the fact that Helvetica’s dots are usually squares. From this typeface, Pentagram created a set of icons for services like bathrooms, hospitals, and transportation, mirroring curves in the lettering to construct the images.",
       "content": {
         "$type": "site.standard.content.markdown",
-        "text": "[](http://www.fastcodesign.com/1672923/nyc-s-new-maps-orient-you-like-a-gps#4 )\n                                                                                          [NYC’s New Maps Orient You Like A GPS](http://www.fastcodesign.com/1672923/nyc-s-new-maps-orient-you-like-a-gps#4)\n\n> Monotype created a new version of Helvetica (famously used in NYC’s subway stops) called Neue Helvetica DOT. Its most easily noted distinction would be its rounded dot, an obvious play on words that references the fact that Helvetica’s dots are usually squares. From this typeface, Pentagram created a set of icons for services like bathrooms, hospitals, and transportation, mirroring curves in the lettering to construct the images."
+        "text": "![NYC’s New Maps Orient You Like A GPS](/media/bafkreieeesoehgwawz344pwxy3itxtpkikduyfvjf4uzwpkypipqx7lt7i.jpg)\n\n[](http://www.fastcodesign.com/1672923/nyc-s-new-maps-orient-you-like-a-gps#4 )\n                                                                                          [NYC’s New Maps Orient You Like A GPS](http://www.fastcodesign.com/1672923/nyc-s-new-maps-orient-you-like-a-gps#4)\n\n> Monotype created a new version of Helvetica (famously used in NYC’s subway stops) called Neue Helvetica DOT. Its most easily noted distinction would be its rounded dot, an obvious play on words that references the fact that Helvetica’s dots are usually squares. From this typeface, Pentagram created a set of icons for services like bathrooms, hospitals, and transportation, mirroring curves in the lettering to construct the images."
+      },
+      "coverImage": {
+        "url": "/media/bafkreieeesoehgwawz344pwxy3itxtpkikduyfvjf4uzwpkypipqx7lt7i.jpg",
+        "mimeType": "image/jpeg",
+        "size": 50209
       }
     },
     {
@@ -81,12 +91,12 @@
       "textContent": "ultrasparky: Monotype — yes, Monotype — Helvetica, 1971",
       "content": {
         "$type": "site.standard.content.markdown",
-        "text": "![](/media/bafkreihcylk2h7wjwsct3cgqd62e5pt6qqfu2rawrm2f7wlnyggtn2bix4.jpg)\n                                                                                          [ultrasparky](http://ultrasparky.tumblr.com/post/35335792618/monotype-yes-monotype-helvetica-1971):\n\n> Monotype — yes, Monotype — Helvetica, 1971"
+        "text": "![](/media/bafkreigdzsvboh72muhh3cvx3xe3auclcx2r425636h2ifqovczjjkmmra.jpg)\n                                                                                          [ultrasparky](http://ultrasparky.tumblr.com/post/35335792618/monotype-yes-monotype-helvetica-1971):\n\n> Monotype — yes, Monotype — Helvetica, 1971"
       },
       "coverImage": {
-        "url": "/media/bafkreihcylk2h7wjwsct3cgqd62e5pt6qqfu2rawrm2f7wlnyggtn2bix4.jpg",
+        "url": "/media/bafkreigdzsvboh72muhh3cvx3xe3auclcx2r425636h2ifqovczjjkmmra.jpg",
         "mimeType": "image/jpeg",
-        "size": 47538
+        "size": 218458
       }
     },
     {
@@ -99,7 +109,12 @@
       "textContent": "Eric Spiekermann’s most overrated things in graphic design",
       "content": {
         "$type": "site.standard.content.markdown",
-        "text": "[](http://listgeeks.com/#!/view/most-overrated-things-in-graphic-design/by/espiekermann )\n                                                                                          Eric Spiekermann’s [most overrated things in graphic design](http://listgeeks.com/#!/view/most-overrated-things-in-graphic-design/by/espiekermann)"
+        "text": "![Eric Spiekermann’s most overrated things in graphic design](/media/bafkreici7r5amd3kqkxuwvvha55l6txmtxxuihif3si6rgjb74yxt4fgyi.png)\n\n[](http://listgeeks.com/#!/view/most-overrated-things-in-graphic-design/by/espiekermann )\n                                                                                          Eric Spiekermann’s [most overrated things in graphic design](http://listgeeks.com/#!/view/most-overrated-things-in-graphic-design/by/espiekermann)"
+      },
+      "coverImage": {
+        "url": "/media/bafkreici7r5amd3kqkxuwvvha55l6txmtxxuihif3si6rgjb74yxt4fgyi.png",
+        "mimeType": "image/png",
+        "size": 51014
       }
     },
     {
@@ -112,7 +127,12 @@
       "textContent": "GReat Ways to Differentiate Helvetica from Arial, a print by George Drury.",
       "content": {
         "$type": "site.standard.content.markdown",
-        "text": "[](http://society6.com/georgedrury/GReat-Ways-to-Differentiate-Helvetica-from-Arial_Print )\n                                                                                          [GReat Ways to Differentiate Helvetica from Arial](http://society6.com/georgedrury/GReat-Ways-to-Differentiate-Helvetica-from-Arial_Print), a print by George Drury."
+        "text": "![GReat Ways to Differentiate Helvetica from Arial, a print by George Drury.](/media/bafkreicmg6yibwuyimcs5nqepgccom5l2g3xgmlsr5quk62pjolya7cvhy.jpg)\n\n[](http://society6.com/georgedrury/GReat-Ways-to-Differentiate-Helvetica-from-Arial_Print )\n                                                                                          [GReat Ways to Differentiate Helvetica from Arial](http://society6.com/georgedrury/GReat-Ways-to-Differentiate-Helvetica-from-Arial_Print), a print by George Drury."
+      },
+      "coverImage": {
+        "url": "/media/bafkreicmg6yibwuyimcs5nqepgccom5l2g3xgmlsr5quk62pjolya7cvhy.jpg",
+        "mimeType": "image/jpeg",
+        "size": 46214
       }
     },
     {
@@ -125,7 +145,12 @@
       "textContent": "Neue Haas Grotesk Brings the Original Helvetica into the Digital Age | Typophile",
       "content": {
         "$type": "site.standard.content.markdown",
-        "text": "[](http://typophile.com/node/82831 )\n                                                                                          [Neue Haas Grotesk Brings the Original Helvetica into the Digital Age | Typophile](http://typophile.com/node/82831)"
+        "text": "![Neue Haas Grotesk Brings the Original Helvetica into the Digital Age | Typophile](/media/bafkreibzbkcvwfe5r4hhv5cweupscft6n4fddhzugchrgzrakdezwdhy7q.jpg)\n\n[](http://typophile.com/node/82831 )\n                                                                                          [Neue Haas Grotesk Brings the Original Helvetica into the Digital Age | Typophile](http://typophile.com/node/82831)"
+      },
+      "coverImage": {
+        "url": "/media/bafkreibzbkcvwfe5r4hhv5cweupscft6n4fddhzugchrgzrakdezwdhy7q.jpg",
+        "mimeType": "image/jpeg",
+        "size": 9741
       }
     },
     {
@@ -154,7 +179,12 @@
       "textContent": "Work by Atipo, a Spanish studio (via The Atlantic).",
       "content": {
         "$type": "site.standard.content.markdown",
-        "text": "[](http://www.theatlantic.com/life/archive/2011/03/hey-youve-got-some-font-on-your-face-typefaces-literally/72853/a )\n                                                                                          Work by [Atipo](http://atipo.es), a Spanish studio (via [The Atlantic](http://www.theatlantic.com/life/archive/2011/03/hey-youve-got-some-font-on-your-face-typefaces-literally/72853/a))."
+        "text": "![Work by Atipo, a Spanish studio (via The Atlantic).](/media/bafkreif75fa55ja2fxw4kv2ds43zi7ulep6iz4gcuiiwbtiigcs73muire.jpg)\n\n[](http://www.theatlantic.com/life/archive/2011/03/hey-youve-got-some-font-on-your-face-typefaces-literally/72853/a )\n                                                                                          Work by [Atipo](http://atipo.es), a Spanish studio (via [The Atlantic](http://www.theatlantic.com/life/archive/2011/03/hey-youve-got-some-font-on-your-face-typefaces-literally/72853/a))."
+      },
+      "coverImage": {
+        "url": "/media/bafkreif75fa55ja2fxw4kv2ds43zi7ulep6iz4gcuiiwbtiigcs73muire.jpg",
+        "mimeType": "image/jpeg",
+        "size": 192933
       }
     },
     {
@@ -167,7 +197,12 @@
       "textContent": "Helvetica hanger by Alegre Industrial.",
       "content": {
         "$type": "site.standard.content.markdown",
-        "text": "[](http://typography-daily.com/2010/12/09/helvetica-hanger/ )\n                                                                                          [Helvetica hanger](http://typography-daily.com/2010/12/09/helvetica-hanger/) by [Alegre Industrial](http://www.alegreindustrial.com/)."
+        "text": "![Helvetica hanger by Alegre Industrial.](/media/bafkreihokel5k4dwqfo5bhojsotwus6lt4ifoypfxm6tne4fqa56xyz35a.jpg)\n\n[](http://typography-daily.com/2010/12/09/helvetica-hanger/ )\n                                                                                          [Helvetica hanger](http://typography-daily.com/2010/12/09/helvetica-hanger/) by [Alegre Industrial](http://www.alegreindustrial.com/)."
+      },
+      "coverImage": {
+        "url": "/media/bafkreihokel5k4dwqfo5bhojsotwus6lt4ifoypfxm6tne4fqa56xyz35a.jpg",
+        "mimeType": "image/jpeg",
+        "size": 18076
       }
     },
     {
@@ -183,7 +218,12 @@
       "textContent": "’T’ Shirts from Masashi Kawamura ‘T’ shirts are T shirts that was designed to have the silhouette of 5 famous typefaces; Helvetica, Caslon, Baskerville, Courier, and Cooper Black.",
       "content": {
         "$type": "site.standard.content.markdown",
-        "text": "[](http://www.masa-ka.com/html/tshirts.html )\n                                                                                          [’T’ Shirts](http://www.masa-ka.com/html/tshirts.html) from [Masashi Kawamura](http://www.masa-ka.com/)\n\n> ‘T’ shirts are T shirts that was designed to have the silhouette of 5 famous typefaces; Helvetica, Caslon, Baskerville, Courier, and Cooper Black."
+        "text": "![’T’ Shirts from Masashi Kawamura](/media/bafkreidnswdbjybbw6xrtjuqaayvv6adktjjwcz3s7il74m6bkcxpx2f6a.jpg)\n\n[](http://www.masa-ka.com/html/tshirts.html )\n                                                                                          [’T’ Shirts](http://www.masa-ka.com/html/tshirts.html) from [Masashi Kawamura](http://www.masa-ka.com/)\n\n> ‘T’ shirts are T shirts that was designed to have the silhouette of 5 famous typefaces; Helvetica, Caslon, Baskerville, Courier, and Cooper Black."
+      },
+      "coverImage": {
+        "url": "/media/bafkreidnswdbjybbw6xrtjuqaayvv6adktjjwcz3s7il74m6bkcxpx2f6a.jpg",
+        "mimeType": "image/jpeg",
+        "size": 59433
       }
     },
     {
@@ -199,7 +239,12 @@
       "textContent": "To Hell With Helvetica t-shirt, available from DeathGob",
       "content": {
         "$type": "site.standard.content.markdown",
-        "text": "[](http://www.flickr.com/photos/deathgob/3992597439/ )\n                                                                                          [To Hell With Helvetica](http://www.flickr.com/photos/deathgob/3992597439/) t-shirt, available from [DeathGob](http://www.deathgob.com/checkit.cfm?product=324TRU)"
+        "text": "![To Hell With Helvetica t-shirt, available from DeathGob](/media/bafkreiaj6zgs5tlydkmu2qmncbnhlh6ctm2c77kgoqv4zqjx3p5k6hmtxe.jpg)\n\n[](http://www.flickr.com/photos/deathgob/3992597439/ )\n                                                                                          [To Hell With Helvetica](http://www.flickr.com/photos/deathgob/3992597439/) t-shirt, available from [DeathGob](http://www.deathgob.com/checkit.cfm?product=324TRU)"
+      },
+      "coverImage": {
+        "url": "/media/bafkreiaj6zgs5tlydkmu2qmncbnhlh6ctm2c77kgoqv4zqjx3p5k6hmtxe.jpg",
+        "mimeType": "image/jpeg",
+        "size": 169089
       }
     },
     {
@@ -214,7 +259,12 @@
       "textContent": "Type Bike by Juan Madrigal)",
       "content": {
         "$type": "site.standard.content.markdown",
-        "text": "[](http://www.flickr.com/photos/23744134@N08/5083049066/ )\n                                                                                          [Type Bike](http://www.flickr.com/photos/23744134@N08/5083049066/) by [Juan Madrigal](http://flickr.com/photos/23744134@N08))"
+        "text": "![Type Bike by Juan Madrigal)](/media/bafkreifm7cxp6hwgzsn5bsqysya5daqa3m4d6polf2zexywpx27mcvw2zu.jpg)\n\n[](http://www.flickr.com/photos/23744134@N08/5083049066/ )\n                                                                                          [Type Bike](http://www.flickr.com/photos/23744134@N08/5083049066/) by [Juan Madrigal](http://flickr.com/photos/23744134@N08))"
+      },
+      "coverImage": {
+        "url": "/media/bafkreifm7cxp6hwgzsn5bsqysya5daqa3m4d6polf2zexywpx27mcvw2zu.jpg",
+        "mimeType": "image/jpeg",
+        "size": 102498
       }
     },
     {
@@ -230,7 +280,12 @@
       "textContent": "The Phenomenon, a life-changing fitness machine from Rob Keller.",
       "content": {
         "$type": "site.standard.content.markdown",
-        "text": "[](http://youshouldliketypetoo.com/helvetica/phenomenon/index.html )\n                                                                                          [The Phenomenon](http://youshouldliketypetoo.com/helvetica/phenomenon/index.html), a life-changing fitness machine from [Rob Keller](http://youshouldliketypetoo.com/)."
+        "text": "![The Phenomenon, a life-changing fitness machine from Rob Keller.](/media/bafkreiaehiiw3lowubauigrr4xeqjwvmy3fj4bqmxi3mwlvu2byxjjd2pq.jpg)\n\n[](http://youshouldliketypetoo.com/helvetica/phenomenon/index.html )\n                                                                                          [The Phenomenon](http://youshouldliketypetoo.com/helvetica/phenomenon/index.html), a life-changing fitness machine from [Rob Keller](http://youshouldliketypetoo.com/)."
+      },
+      "coverImage": {
+        "url": "/media/bafkreiaehiiw3lowubauigrr4xeqjwvmy3fj4bqmxi3mwlvu2byxjjd2pq.jpg",
+        "mimeType": "image/jpeg",
+        "size": 131347
       }
     },
     {
@@ -262,7 +317,12 @@
       "textContent": "HelvetiNote for the iPad.",
       "content": {
         "$type": "site.standard.content.markdown",
-        "text": "[](http://www.deathtomarkerfelt.com/ )\n                                                                                          [HelvetiNote](http://www.deathtomarkerfelt.com/) for the iPad."
+        "text": "![HelvetiNote for the iPad.](/media/bafkreihzys7wuwuay24shghnacii5gkjav4frrvxl4ualmvxmx7sbyvraa.jpg)\n\n[](http://www.deathtomarkerfelt.com/ )\n                                                                                          [HelvetiNote](http://www.deathtomarkerfelt.com/) for the iPad."
+      },
+      "coverImage": {
+        "url": "/media/bafkreihzys7wuwuay24shghnacii5gkjav4frrvxl4ualmvxmx7sbyvraa.jpg",
+        "mimeType": "image/jpeg",
+        "size": 28301
       }
     },
     {
@@ -277,7 +337,12 @@
       "textContent": "There’s more to life than Helvetica t-shirt by Shirley-Ann Dick.",
       "content": {
         "$type": "site.standard.content.markdown",
-        "text": "[](http://www.behance.net/Gallery/10-minute-Tshirt/281570 )\n                                                                                          [There’s more to life than Helvetica t-shirt](http://www.behance.net/Gallery/10-minute-Tshirt/281570) by [Shirley-Ann Dick](http://www.missweblash.com/)."
+        "text": "![There’s more to life than Helvetica t-shirt by Shirley-Ann Dick.](/media/bafkreigeqr4wrve7kqqmwyevfdaeljoomxatxdtbgckdk26qpilkwwsnau.jpg)\n\n[](http://www.behance.net/Gallery/10-minute-Tshirt/281570 )\n                                                                                          [There’s more to life than Helvetica t-shirt](http://www.behance.net/Gallery/10-minute-Tshirt/281570) by [Shirley-Ann Dick](http://www.missweblash.com/)."
+      },
+      "coverImage": {
+        "url": "/media/bafkreigeqr4wrve7kqqmwyevfdaeljoomxatxdtbgckdk26qpilkwwsnau.jpg",
+        "mimeType": "image/jpeg",
+        "size": 182433
       }
     },
     {
@@ -308,7 +373,12 @@
       "textContent": "Helvetica Moleskine",
       "content": {
         "$type": "site.standard.content.markdown",
-        "text": "[](http://www.moleskine.com/custom_editions/stories/art/the_helvetica_project.php )\n                                                                                          [Helvetica Moleskine](http://www.moleskine.com/custom_editions/stories/art/the_helvetica_project.php)"
+        "text": "![Helvetica Moleskine](/media/bafkreif7oduihskyh3y77lhtkre7lldlwjl2usd5gqc6fysctdzbjyp7ka.jpg)\n\n[](http://www.moleskine.com/custom_editions/stories/art/the_helvetica_project.php )\n                                                                                          [Helvetica Moleskine](http://www.moleskine.com/custom_editions/stories/art/the_helvetica_project.php)"
+      },
+      "coverImage": {
+        "url": "/media/bafkreif7oduihskyh3y77lhtkre7lldlwjl2usd5gqc6fysctdzbjyp7ka.jpg",
+        "mimeType": "image/jpeg",
+        "size": 31928
       }
     },
     {
@@ -355,7 +425,12 @@
       "textContent": "Serif Bueller’s Day Off, a comic from PVP.",
       "content": {
         "$type": "site.standard.content.markdown",
-        "text": "[](http://www.pvponline.com/2010/09/10/serif-buellers-day-off/ )\n                                                                                          [Serif Bueller’s Day Off](http://www.pvponline.com/2010/09/10/serif-buellers-day-off/), a comic from [PVP](http://www.pvponline.com/)."
+        "text": "![Serif Bueller’s Day Off, a comic from PVP.](/media/bafkreiekqz5uddb7z4suungry63xudybtx5ltc5tj5jugjnib36ypg7lji.png)\n\n[](http://www.pvponline.com/2010/09/10/serif-buellers-day-off/ )\n                                                                                          [Serif Bueller’s Day Off](http://www.pvponline.com/2010/09/10/serif-buellers-day-off/), a comic from [PVP](http://www.pvponline.com/)."
+      },
+      "coverImage": {
+        "url": "/media/bafkreiekqz5uddb7z4suungry63xudybtx5ltc5tj5jugjnib36ypg7lji.png",
+        "mimeType": "image/png",
+        "size": 236405
       }
     },
     {
@@ -371,7 +446,12 @@
       "textContent": "Helvetica Experiments by Neha Hattangdi. Thanks to @TommyVF for the link.",
       "content": {
         "$type": "site.standard.content.markdown",
-        "text": "[](http://www.behance.net/NehaHattangdi/Frame/498492 )\n                                                                                          [Helvetica Experiments](http://www.behance.net/NehaHattangdi/Frame/498492) by [Neha Hattangdi](http://www.behance.net/NehaHattangdi/frame).\n\nThanks to [@TommyVF](http://twitter.com/TommyVF) for the link."
+        "text": "![Helvetica Experiments by Neha Hattangdi.](/media/bafkreid2kl4q6qpa7ibrbotlfdrtqx3fkutemrrfuaddco4yagh2u54vau.jpg)\n\n[](http://www.behance.net/NehaHattangdi/Frame/498492 )\n                                                                                          [Helvetica Experiments](http://www.behance.net/NehaHattangdi/Frame/498492) by [Neha Hattangdi](http://www.behance.net/NehaHattangdi/frame).\n\nThanks to [@TommyVF](http://twitter.com/TommyVF) for the link."
+      },
+      "coverImage": {
+        "url": "/media/bafkreid2kl4q6qpa7ibrbotlfdrtqx3fkutemrrfuaddco4yagh2u54vau.jpg",
+        "mimeType": "image/jpeg",
+        "size": 173592
       }
     },
     {
@@ -386,7 +466,12 @@
       "textContent": "Helvetica in space After reading Ben Terret’s post regarding how many helveticas it would take to reach the moon, Jason Kottke decided to examine what size Helvetica would need to be set at to fill the space between the Earth and the Moon. But let’s say you wanted to stretch one “helvetica” over the same distance…at what point size would you need to set it? The answer is 282.6 billion points. At that size, the “h” would be 44,600 miles tall, roughly 5.6 times as tall as the Earth. Here’s what that would look like: He also takes a look at the equivalent type size of the two celestial bodies.",
       "content": {
         "$type": "site.standard.content.markdown",
-        "text": "# Helvetica in space\n\n                    After reading [Ben Terret’s](http://noisydecentgraphics.typepad.com/design/) post regarding [how many helveticas it would take to reach the moon](http://noisydecentgraphics.typepad.com/design/2010/07/how-many-helvet.html), [Jason Kottke](http://kottke.org) decided to examine what size Helvetica would need to be set at to fill the space between the Earth and the Moon.\n\n> But let’s say you wanted to stretch one “helvetica” over the same distance…at what point size would you need to set it? The answer is 282.6 billion points. At that size, the “h” would be 44,600 miles tall, roughly 5.6 times as tall as the Earth. Here’s what that would look like:\n\n[![Helvetica in space](/media/157484351e4128e2395f.jpg)](http://kottke.org/10/09/helvetica-in-space)\n\nHe also takes a look at the equivalent type size of the two celestial bodies."
+        "text": "# Helvetica in space\n\n                    After reading [Ben Terret’s](http://noisydecentgraphics.typepad.com/design/) post regarding [how many helveticas it would take to reach the moon](http://noisydecentgraphics.typepad.com/design/2010/07/how-many-helvet.html), [Jason Kottke](http://kottke.org) decided to examine what size Helvetica would need to be set at to fill the space between the Earth and the Moon.\n\n> But let’s say you wanted to stretch one “helvetica” over the same distance…at what point size would you need to set it? The answer is 282.6 billion points. At that size, the “h” would be 44,600 miles tall, roughly 5.6 times as tall as the Earth. Here’s what that would look like:\n\n[![Helvetica in space](/media/bafkreib2dury33pmgr2tben2fvq7e2kskeysmf3czjvqiy54ajcqs3xniy.jpg)](http://kottke.org/10/09/helvetica-in-space)\n\nHe also takes a look at the equivalent type size of the two celestial bodies."
+      },
+      "coverImage": {
+        "url": "/media/bafkreib2dury33pmgr2tben2fvq7e2kskeysmf3czjvqiy54ajcqs3xniy.jpg",
+        "mimeType": "image/jpeg",
+        "size": 6750
       }
     },
     {
@@ -402,7 +487,12 @@
       "textContent": "Live Simply Use Helvetica t-shirt by Lamosca (original colour photo by Naz Hamid). The shirt doesn’t appear to be on Lamosca’s site any longer, so the photo will have to suffice.",
       "content": {
         "$type": "site.standard.content.markdown",
-        "text": "[](http://www.subtraction.com/2007/05/16/helvetica-he )\n                                                                                          [Live Simply Use Helvetica](http://www.subtraction.com/2007/05/16/helvetica-he) t-shirt by [Lamosca](http://www.lamosca.com) (original [colour photo](http://www.flickr.com/photos/absenter/423429981/in/set-72157600003397745/) by [Naz Hamid](http://weightshift.com/)). The shirt doesn’t appear to be on Lamosca’s site any longer, so the photo will have to suffice."
+        "text": "![Live Simply Use Helvetica t-shirt by Lamosca (original colour photo by Naz…](/media/bafkreidmwgzun4dmisadfhbncrluyqj4uo4ehuhj7sknsks2bm423ddczy.jpg)\n\n[](http://www.subtraction.com/2007/05/16/helvetica-he )\n                                                                                          [Live Simply Use Helvetica](http://www.subtraction.com/2007/05/16/helvetica-he) t-shirt by [Lamosca](http://www.lamosca.com) (original [colour photo](http://www.flickr.com/photos/absenter/423429981/in/set-72157600003397745/) by [Naz Hamid](http://weightshift.com/)). The shirt doesn’t appear to be on Lamosca’s site any longer, so the photo will have to suffice."
+      },
+      "coverImage": {
+        "url": "/media/bafkreidmwgzun4dmisadfhbncrluyqj4uo4ehuhj7sknsks2bm423ddczy.jpg",
+        "mimeType": "image/jpeg",
+        "size": 47853
       }
     },
     {
@@ -418,7 +508,12 @@
       "textContent": "Arial is not my type t-shirts.",
       "content": {
         "$type": "site.standard.content.markdown",
-        "text": "[](http://www.not-my-type.com/ )\n                                                                                          [Arial is not my type](http://www.not-my-type.com/) t-shirts."
+        "text": "![Arial is not my type t-shirts.](/media/bafkreiaiiw6gg6gaomo6b2cmgw4kxfn35ha5wacarxjtw7bwxx2oqssq7u.png)\n\n[](http://www.not-my-type.com/ )\n                                                                                          [Arial is not my type](http://www.not-my-type.com/) t-shirts."
+      },
+      "coverImage": {
+        "url": "/media/bafkreiaiiw6gg6gaomo6b2cmgw4kxfn35ha5wacarxjtw7bwxx2oqssq7u.png",
+        "mimeType": "image/png",
+        "size": 176304
       }
     },
     {
@@ -431,7 +526,12 @@
       "textContent": "Helvetica cookie cutters by Beverly Hsu.",
       "content": {
         "$type": "site.standard.content.markdown",
-        "text": "[](http://beverlyhsu.com/cookies.html )\n                                                                                          [Helvetica cookie cutters](http://beverlyhsu.com/cookies.html) by [Beverly Hsu](http://beverlyhsu.com)."
+        "text": "![Helvetica cookie cutters by Beverly Hsu.](/media/bafkreiapuki437vus4qaec2nobaf4ed5rcdnjolgj7cwanqabpcqm5mizi.jpg)\n\n[](http://beverlyhsu.com/cookies.html )\n                                                                                          [Helvetica cookie cutters](http://beverlyhsu.com/cookies.html) by [Beverly Hsu](http://beverlyhsu.com)."
+      },
+      "coverImage": {
+        "url": "/media/bafkreiapuki437vus4qaec2nobaf4ed5rcdnjolgj7cwanqabpcqm5mizi.jpg",
+        "mimeType": "image/jpeg",
+        "size": 150604
       }
     },
     {
@@ -447,7 +547,12 @@
       "textContent": "Laser cut Helvetica by Cut Out Paper.",
       "content": {
         "$type": "site.standard.content.markdown",
-        "text": "[](http://www.cutoutpaper.com/cutoutpaper.com/Cut_Out_Paper_-_Helvetica.html )\n                                                                                          [Laser cut Helvetica](http://www.cutoutpaper.com/cutoutpaper.com/Cut_Out_Paper_-_Helvetica.html) by [Cut Out Paper](http://www.cutoutpaper.com)."
+        "text": "![Laser cut Helvetica by Cut Out Paper.](/media/bafkreiamn7damgqozju644uulqjplbkpt4o555fc7ptxxe7e3dnjseyxa4.jpg)\n\n[](http://www.cutoutpaper.com/cutoutpaper.com/Cut_Out_Paper_-_Helvetica.html )\n                                                                                          [Laser cut Helvetica](http://www.cutoutpaper.com/cutoutpaper.com/Cut_Out_Paper_-_Helvetica.html) by [Cut Out Paper](http://www.cutoutpaper.com)."
+      },
+      "coverImage": {
+        "url": "/media/bafkreiamn7damgqozju644uulqjplbkpt4o555fc7ptxxe7e3dnjseyxa4.jpg",
+        "mimeType": "image/jpeg",
+        "size": 96575
       }
     },
     {
@@ -463,7 +568,12 @@
       "textContent": "Hel-Fucking-Vetica t-shirt by Khoi Vinh.",
       "content": {
         "$type": "site.standard.content.markdown",
-        "text": "[](http://www.wireandtwine.com/store/products/subtraction-hel.html )\n                                                                                          [Hel-Fucking-Vetica](http://www.wireandtwine.com/store/products/subtraction-hel.html) t-shirt by [Khoi Vinh](http://subtraction.com/)."
+        "text": "![Hel-Fucking-Vetica t-shirt by Khoi Vinh.](/media/bafkreihxorrstvkhqcvgkigtgmvb5qmhfxzv7w5hnxwqyrxa52nhfzc65y.jpg)\n\n[](http://www.wireandtwine.com/store/products/subtraction-hel.html )\n                                                                                          [Hel-Fucking-Vetica](http://www.wireandtwine.com/store/products/subtraction-hel.html) t-shirt by [Khoi Vinh](http://subtraction.com/)."
+      },
+      "coverImage": {
+        "url": "/media/bafkreihxorrstvkhqcvgkigtgmvb5qmhfxzv7w5hnxwqyrxa52nhfzc65y.jpg",
+        "mimeType": "image/jpeg",
+        "size": 73534
       }
     },
     {
@@ -479,7 +589,12 @@
       "textContent": "Everything you ever wanted or needed to know about typography. by Christopher Branson",
       "content": {
         "$type": "site.standard.content.markdown",
-        "text": "[](http://www.flickr.com/photos/kerntheword/4822017518/in/pool-lovehelvetica )\n                                                                                          [Everything you ever wanted or needed to know about typography.](http://www.flickr.com/photos/kerntheword/4822017518/in/pool-lovehelvetica) by [Christopher Branson](http://flickr.com/photos/kerntheword)"
+        "text": "![Everything you ever wanted or needed to know about typography. by Christopher…](/media/bafkreiapwgmy6wtt2z7f36eorihyddydmn27qpqupqngtmzuujqec5lfgq.jpg)\n\n[](http://www.flickr.com/photos/kerntheword/4822017518/in/pool-lovehelvetica )\n                                                                                          [Everything you ever wanted or needed to know about typography.](http://www.flickr.com/photos/kerntheword/4822017518/in/pool-lovehelvetica) by [Christopher Branson](http://flickr.com/photos/kerntheword)"
+      },
+      "coverImage": {
+        "url": "/media/bafkreiapwgmy6wtt2z7f36eorihyddydmn27qpqupqngtmzuujqec5lfgq.jpg",
+        "mimeType": "image/jpeg",
+        "size": 69031
       }
     },
     {
@@ -492,7 +607,12 @@
       "textContent": "Calvetica for the iPhone. A minimalist app, that works with the built-in calendar system.",
       "content": {
         "$type": "site.standard.content.markdown",
-        "text": "[](http://calvetica.com )\n                                                                                          [Calvetica](http://calvetica.com) for the iPhone. A minimalist app, that works with the built-in calendar system."
+        "text": "![Calvetica for the iPhone. A minimalist app, that works with the built-in…](/media/bafkreic3d3bxpznvyeij4wkfihuhd5jwpen6anzdbziedmv4kjsfylj6yq.jpg)\n\n[](http://calvetica.com )\n                                                                                          [Calvetica](http://calvetica.com) for the iPhone. A minimalist app, that works with the built-in calendar system."
+      },
+      "coverImage": {
+        "url": "/media/bafkreic3d3bxpznvyeij4wkfihuhd5jwpen6anzdbziedmv4kjsfylj6yq.jpg",
+        "mimeType": "image/jpeg",
+        "size": 36106
       }
     },
     {
@@ -540,7 +660,12 @@
       "textContent": "Helveticards by UD+M. Designed with both the typophile and card player in mind, Helveticards are the beautiful, usable alternative to the traditional deck of cards that both Vignelli and Brunson would be happy to deal. (I’d like to think so, at least.)",
       "content": {
         "$type": "site.standard.content.markdown",
-        "text": "[](http://helveticards.uberdm.com/ )\n                                                                                          [Helveticards](http://helveticards.uberdm.com/) by [UD+M](http://uberdm.com/).\n\n> Designed with both the typophile and card player in mind, Helveticards are the beautiful, usable alternative to the traditional deck of cards that both Vignelli and Brunson would be happy to deal. (I’d like to think so, at least.)"
+        "text": "![Helveticards by UD+M.](/media/bafkreicbvm4ovsalnwg7mtr5cjmoxc6zkowr2ctvu5u5cl23naurutugny.jpg)\n\n[](http://helveticards.uberdm.com/ )\n                                                                                          [Helveticards](http://helveticards.uberdm.com/) by [UD+M](http://uberdm.com/).\n\n> Designed with both the typophile and card player in mind, Helveticards are the beautiful, usable alternative to the traditional deck of cards that both Vignelli and Brunson would be happy to deal. (I’d like to think so, at least.)"
+      },
+      "coverImage": {
+        "url": "/media/bafkreicbvm4ovsalnwg7mtr5cjmoxc6zkowr2ctvu5u5cl23naurutugny.jpg",
+        "mimeType": "image/jpeg",
+        "size": 29976
       }
     },
     {
@@ -556,7 +681,12 @@
       "textContent": "Anamorphic Helvetica by Charlie Mitchell. This is Anamorphic Typography. I created it during a year at Plymouth College of Art and Design, as an experiment to demonstrate this concept. It was difficult to achieve smooth lines as the walls were just painted breeze blocks, but i am happy that the idea is clear.",
       "content": {
         "$type": "site.standard.content.markdown",
-        "text": "[](http://www.typographyserved.com/Gallery/Anamorphic_Helvetica/330746 )\n                                                                                          [Anamorphic Helvetica](http://www.typographyserved.com/Gallery/Anamorphic_Helvetica/330746) by Charlie Mitchell.\n\n> This is Anamorphic Typography.  I created it during a year at Plymouth College of Art and Design, as an experiment to demonstrate this concept.  It was difficult to achieve smooth lines as the walls were just painted breeze blocks, but i am happy that the idea is clear."
+        "text": "![Anamorphic Helvetica by Charlie Mitchell.](/media/bafkreidbno6zq7zsglqonugsgqdx5nyie64oohjcdaygk2lpkddk2zq42q.jpg)\n\n[](http://www.typographyserved.com/Gallery/Anamorphic_Helvetica/330746 )\n                                                                                          [Anamorphic Helvetica](http://www.typographyserved.com/Gallery/Anamorphic_Helvetica/330746) by Charlie Mitchell.\n\n> This is Anamorphic Typography.  I created it during a year at Plymouth College of Art and Design, as an experiment to demonstrate this concept.  It was difficult to achieve smooth lines as the walls were just painted breeze blocks, but i am happy that the idea is clear."
+      },
+      "coverImage": {
+        "url": "/media/bafkreidbno6zq7zsglqonugsgqdx5nyie64oohjcdaygk2lpkddk2zq42q.jpg",
+        "mimeType": "image/jpeg",
+        "size": 223939
       }
     },
     {
@@ -588,7 +718,12 @@
       "textContent": "Neue Helvetica Arabic designed by Nadina Chahine for Linotype.",
       "content": {
         "$type": "site.standard.content.markdown",
-        "text": "[](http://ilovetypography.com/2009/12/04/neue-helvetica-arabic-wishing-on-a-typeface/ )\n                                                                                          [Neue Helvetica Arabic](http://ilovetypography.com/2009/12/04/neue-helvetica-arabic-wishing-on-a-typeface/) designed by [Nadina Chahine](http://www.arabictype.com/blog/) for [Linotype](http://www.linotype.com/670004/neuehelveticaarabic-family.html#)."
+        "text": "![Neue Helvetica Arabic designed by Nadina Chahine for Linotype.](/media/bafkreiek4b4v3bviefgg4fhklc7pczxqhvtx7rc3354wj7j753lkcsnd6i.png)\n\n[](http://ilovetypography.com/2009/12/04/neue-helvetica-arabic-wishing-on-a-typeface/ )\n                                                                                          [Neue Helvetica Arabic](http://ilovetypography.com/2009/12/04/neue-helvetica-arabic-wishing-on-a-typeface/) designed by [Nadina Chahine](http://www.arabictype.com/blog/) for [Linotype](http://www.linotype.com/670004/neuehelveticaarabic-family.html#)."
+      },
+      "coverImage": {
+        "url": "/media/bafkreiek4b4v3bviefgg4fhklc7pczxqhvtx7rc3354wj7j753lkcsnd6i.png",
+        "mimeType": "image/png",
+        "size": 13665
       }
     },
     {
@@ -604,7 +739,12 @@
       "textContent": "Helvetica Neue Descending from Typography Shop. Also available in tank top and hoodie form.",
       "content": {
         "$type": "site.standard.content.markdown",
-        "text": "[](http://typographyshop.com/helvetica_t-shirt.html )\n                                                                                          [Helvetica Neue Descending](http://typographyshop.com/helvetica_t-shirt.html) from [Typography Shop](http://typographyshop.com/). Also available in tank top and hoodie form."
+        "text": "![Helvetica Neue Descending from Typography Shop. Also available in tank top and…](/media/bafkreieenwnu7lpj4u2yeq6rh6rhlan3z5jzmmveo6aurhwwtqbrdht2bi.jpg)\n\n[](http://typographyshop.com/helvetica_t-shirt.html )\n                                                                                          [Helvetica Neue Descending](http://typographyshop.com/helvetica_t-shirt.html) from [Typography Shop](http://typographyshop.com/). Also available in tank top and hoodie form."
+      },
+      "coverImage": {
+        "url": "/media/bafkreieenwnu7lpj4u2yeq6rh6rhlan3z5jzmmveo6aurhwwtqbrdht2bi.jpg",
+        "mimeType": "image/jpeg",
+        "size": 44399
       }
     },
     {
@@ -652,7 +792,12 @@
       "textContent": "Combining Type With Helvetica. Our first guest is Indra Kupferschmid, a German typographer and writer who lives in Bonn and teaches in Saarbrücken at the French border. As co-author of “Helvetica forever”, Indra is often asked what typeface to combine with the world’s most famous font. As Indra puts it, “Helvetica is often described as the tasteless white rice among typefaces: satisfies easily, cheap and fast. But the good thing is, you can take the design into different directions with the sauce and side dishes (the typefaces you pair with Helvetica).”",
       "content": {
         "$type": "site.standard.content.markdown",
-        "text": "[](http://www.fontshop.com/blog/?cat=92 )\n                                                                                          [Combining Type With Helvetica](http://www.fontshop.com/blog/?cat=92).\n\n> Our first guest is Indra Kupferschmid, a German typographer and writer who lives in Bonn and teaches in Saarbrücken at the French border. As co-author of “Helvetica forever”, Indra is often asked what typeface to combine with the world’s most famous font. As Indra puts it, “Helvetica is often described as the tasteless white rice among typefaces: satisfies easily, cheap and fast. But the good thing is, you can take the design into different directions with the sauce and side dishes (the typefaces you pair with Helvetica).”"
+        "text": "![Combining Type With Helvetica.](/media/bafkreihbqihpkrxs4hp7pqgn26bwa7qq3cld5v3u6jycpn5vqhvfccj2wi.gif)\n\n[](http://www.fontshop.com/blog/?cat=92 )\n                                                                                          [Combining Type With Helvetica](http://www.fontshop.com/blog/?cat=92).\n\n> Our first guest is Indra Kupferschmid, a German typographer and writer who lives in Bonn and teaches in Saarbrücken at the French border. As co-author of “Helvetica forever”, Indra is often asked what typeface to combine with the world’s most famous font. As Indra puts it, “Helvetica is often described as the tasteless white rice among typefaces: satisfies easily, cheap and fast. But the good thing is, you can take the design into different directions with the sauce and side dishes (the typefaces you pair with Helvetica).”"
+      },
+      "coverImage": {
+        "url": "/media/bafkreihbqihpkrxs4hp7pqgn26bwa7qq3cld5v3u6jycpn5vqhvfccj2wi.gif",
+        "mimeType": "image/gif",
+        "size": 6359
       }
     },
     {
@@ -685,7 +830,12 @@
       "textContent": "Helvetica poster by Stempel, similar to the one seen in Mad Men.",
       "content": {
         "$type": "site.standard.content.markdown",
-        "text": "[](http://www.flickr.com/photos/rumberodesign/443476323/ )\n                                                                                          [Helvetica poster](http://www.flickr.com/photos/rumberodesign/443476323/) by Stempel, similar to the one seen in [Mad Men](http://helveti.ca/post/894387302/helvetica-poster-seen-in-season-4-episode-2-of-mad)."
+        "text": "![Helvetica poster by Stempel, similar to the one seen in Mad Men.](/media/bafkreifrpz7e6knnk6tdkhkhrr5tet7h5oltgnbbwrqhkt6b33ihs7itee.jpg)\n\n[](http://www.flickr.com/photos/rumberodesign/443476323/ )\n                                                                                          [Helvetica poster](http://www.flickr.com/photos/rumberodesign/443476323/) by Stempel, similar to the one seen in [Mad Men](http://helveti.ca/post/894387302/helvetica-poster-seen-in-season-4-episode-2-of-mad)."
+      },
+      "coverImage": {
+        "url": "/media/bafkreifrpz7e6knnk6tdkhkhrr5tet7h5oltgnbbwrqhkt6b33ihs7itee.jpg",
+        "mimeType": "image/jpeg",
+        "size": 93288
       }
     },
     {
@@ -701,7 +851,12 @@
       "textContent": "Helvetica poster seen in Season 4 Episode 2 of Mad Men",
       "content": {
         "$type": "site.standard.content.markdown",
-        "text": "[](http://www.flickr.com/photos/nicksherman/4852351873/ )\n                                                                                          [Helvetica poster](http://www.flickr.com/photos/nicksherman/4852351873/) seen in Season 4 Episode 2 of Mad Men"
+        "text": "![Helvetica poster seen in Season 4 Episode 2 of Mad Men](/media/bafkreihxqzni35rywxewdap6hvtqqvn7r52mpzeo2uxpqcnwbifuptyvyu.jpg)\n\n[](http://www.flickr.com/photos/nicksherman/4852351873/ )\n                                                                                          [Helvetica poster](http://www.flickr.com/photos/nicksherman/4852351873/) seen in Season 4 Episode 2 of Mad Men"
+      },
+      "coverImage": {
+        "url": "/media/bafkreihxqzni35rywxewdap6hvtqqvn7r52mpzeo2uxpqcnwbifuptyvyu.jpg",
+        "mimeType": "image/jpeg",
+        "size": 84347
       }
     },
     {
@@ -717,7 +872,12 @@
       "textContent": "Bastardizing Helvetica by Michael Tierney",
       "content": {
         "$type": "site.standard.content.markdown",
-        "text": "[](http://level-87.blogspot.com/2010/01/bastardizing-helvetica.html )\n                                                                                          [Bastardizing Helvetica](http://level-87.blogspot.com/2010/01/bastardizing-helvetica.html) by Michael Tierney"
+        "text": "![Bastardizing Helvetica by Michael Tierney](/media/bafkreicylxalsyxhvqbvzb4ubmpxhycuqcbwlinptmwse3oymjyeowx75e.jpg)\n\n[](http://level-87.blogspot.com/2010/01/bastardizing-helvetica.html )\n                                                                                          [Bastardizing Helvetica](http://level-87.blogspot.com/2010/01/bastardizing-helvetica.html) by Michael Tierney"
+      },
+      "coverImage": {
+        "url": "/media/bafkreicylxalsyxhvqbvzb4ubmpxhycuqcbwlinptmwse3oymjyeowx75e.jpg",
+        "mimeType": "image/jpeg",
+        "size": 66618
       }
     },
     {
@@ -765,7 +925,12 @@
       "textContent": "Degrading Helvetica by Patrick Branigan A paper landscape created to comment on the consequences of the visual world becoming oversaturated with the font Helvetica.",
       "content": {
         "$type": "site.standard.content.markdown",
-        "text": "[](http://www.patrickbranigan.com/helvetica.html )\n                                                                                          [Degrading Helvetica](http://www.patrickbranigan.com/helvetica.html) by Patrick Branigan\n\n> A paper landscape created to comment on the consequences of the visual world becoming oversaturated with the font Helvetica."
+        "text": "![Degrading Helvetica by Patrick Branigan](/media/bafkreih4mcxif5g6abbnwo2lzyjrn6n3az72ke2gbefmecfcruf56ap6ya.jpg)\n\n[](http://www.patrickbranigan.com/helvetica.html )\n                                                                                          [Degrading Helvetica](http://www.patrickbranigan.com/helvetica.html) by Patrick Branigan\n\n> A paper landscape created to comment on the consequences of the visual world becoming oversaturated with the font Helvetica."
+      },
+      "coverImage": {
+        "url": "/media/bafkreih4mcxif5g6abbnwo2lzyjrn6n3az72ke2gbefmecfcruf56ap6ya.jpg",
+        "mimeType": "image/jpeg",
+        "size": 31803
       }
     },
     {
@@ -780,7 +945,12 @@
       "textContent": "Creative Review - The Helvetica killer. Helvetica may be the world’s most popular typeface but one man is having none of it. Type designer Bruno Maag of Dalton Maag, views Helvetica’s popularity with a mixture of bemusement and irritation. So he has decided to do something about it. With the Dalton Maag team, he has created Aktiv Grotesk, a typeface designed to provide an alternative (and, he hopes, improvement) to Helvetica.",
       "content": {
         "$type": "site.standard.content.markdown",
-        "text": "[](http://www.creativereview.co.uk/cr-blog/2010/july/the-helvetica-killer )\n                                                                                          [Creative Review - The Helvetica killer](http://www.creativereview.co.uk/cr-blog/2010/july/the-helvetica-killer).\n\n> Helvetica may be the world’s most popular typeface but one man is having none of it. Type designer Bruno Maag of Dalton Maag, views Helvetica’s popularity with a mixture of bemusement and irritation. So he has decided to do something about it. With the Dalton Maag team, he has created Aktiv Grotesk, a typeface designed to provide an alternative (and, he hopes, improvement) to Helvetica."
+        "text": "![Creative Review - The Helvetica killer.](/media/bafkreifsaij4tbugomna7utu5wyae2ubeadjhwjvn2ippxuujx2knlrhyy.jpg)\n\n[](http://www.creativereview.co.uk/cr-blog/2010/july/the-helvetica-killer )\n                                                                                          [Creative Review - The Helvetica killer](http://www.creativereview.co.uk/cr-blog/2010/july/the-helvetica-killer).\n\n> Helvetica may be the world’s most popular typeface but one man is having none of it. Type designer Bruno Maag of Dalton Maag, views Helvetica’s popularity with a mixture of bemusement and irritation. So he has decided to do something about it. With the Dalton Maag team, he has created Aktiv Grotesk, a typeface designed to provide an alternative (and, he hopes, improvement) to Helvetica."
+      },
+      "coverImage": {
+        "url": "/media/bafkreifsaij4tbugomna7utu5wyae2ubeadjhwjvn2ippxuujx2knlrhyy.jpg",
+        "mimeType": "image/jpeg",
+        "size": 292635
       }
     },
     {
@@ -814,7 +984,12 @@
       "textContent": "Helvetify for Safari. Helvetify is an extension that basically sets the web page’s font to, yes, Helvetica (Neue to be exact.) With Safari 5, Helvetica on the web truly looks beautiful.",
       "content": {
         "$type": "site.standard.content.markdown",
-        "text": "[](http://johanbrook.com/safari/ )\n                                                                                          [Helvetify](http://johanbrook.com/safari/) for Safari.\n\n> Helvetify is an extension that basically sets the web page’s font to, yes, Helvetica (Neue to be exact.) With Safari 5, Helvetica on the web truly looks beautiful."
+        "text": "![Helvetify for Safari.](/media/bafkreieqbpxgx6hpja4bjn53rkfopygrva4dtcrcresksyb3qk33ru4zhm.png)\n\n[](http://johanbrook.com/safari/ )\n                                                                                          [Helvetify](http://johanbrook.com/safari/) for Safari.\n\n> Helvetify is an extension that basically sets the web page’s font to, yes, Helvetica (Neue to be exact.) With Safari 5, Helvetica on the web truly looks beautiful."
+      },
+      "coverImage": {
+        "url": "/media/bafkreieqbpxgx6hpja4bjn53rkfopygrva4dtcrcresksyb3qk33ru4zhm.png",
+        "mimeType": "image/png",
+        "size": 16705
       }
     },
     {
@@ -827,7 +1002,12 @@
       "textContent": "Helvetica Trade Advertising 02 Print design and production Volume 2 - Issue 6, 1966 From the archive of Michael Hernan",
       "content": {
         "$type": "site.standard.content.markdown",
-        "text": "[](http://www.flickr.com/photos/ekusupo/114732870/ )\n                                                                                          [Helvetica Trade Advertising 02](http://www.flickr.com/photos/ekusupo/114732870/)\n\n> Print design and production\n> Volume 2 - Issue 6, 1966\n> From the archive of Michael Hernan"
+        "text": "![Helvetica Trade Advertising 02](/media/bafkreigj7wofpquadtanrchtsi3qe5kw47wx6m2axv6wvgjaxmi7vqyecm.jpg)\n\n[](http://www.flickr.com/photos/ekusupo/114732870/ )\n                                                                                          [Helvetica Trade Advertising 02](http://www.flickr.com/photos/ekusupo/114732870/)\n\n> Print design and production\n> Volume 2 - Issue 6, 1966\n> From the archive of Michael Hernan"
+      },
+      "coverImage": {
+        "url": "/media/bafkreigj7wofpquadtanrchtsi3qe5kw47wx6m2axv6wvgjaxmi7vqyecm.jpg",
+        "mimeType": "image/jpeg",
+        "size": 67438
       }
     },
     {
@@ -843,7 +1023,12 @@
       "textContent": "Type Shirts from DADADA Studio.",
       "content": {
         "$type": "site.standard.content.markdown",
-        "text": "[](http://www.dadadastudio.eu/ )\n                                                                                          [Type Shirts](http://www.dadadastudio.eu/shop/?c=8) from [DADADA Studio](http://www.dadadastudio.eu/)."
+        "text": "![Type Shirts from DADADA Studio.](/media/bafkreibfrsvq3chulvzlsete3zebaqwg2jlzslsfdxihojg5cnyqt2dykm.jpg)\n\n[](http://www.dadadastudio.eu/ )\n                                                                                          [Type Shirts](http://www.dadadastudio.eu/shop/?c=8) from [DADADA Studio](http://www.dadadastudio.eu/)."
+      },
+      "coverImage": {
+        "url": "/media/bafkreibfrsvq3chulvzlsete3zebaqwg2jlzslsfdxihojg5cnyqt2dykm.jpg",
+        "mimeType": "image/jpeg",
+        "size": 118319
       }
     },
     {
@@ -878,7 +1063,12 @@
       "textContent": "El Vética t-shirt. Celebrating the career of Mexico’s only typographer/luchador. El Vética, also known as El Kernudo, fought out of the small town of San Serif. He held the Mexican Inter-Continental belt for an unprecedented 7 years, from 1977–84. He also starred in several telenovelas, most notably Las esposas del Luchador and El Santo y sus Súper Amigos.",
       "content": {
         "$type": "site.standard.content.markdown",
-        "text": "[](http://feedstore.muledesign.com/product/el-vética )\n                                                                                          [El Vética](http://feedstore.muledesign.com/product/el-v%C3%A9tica) t-shirt.\n\n> Celebrating the career of Mexico’s only typographer/luchador. El Vética, also known as El Kernudo, fought out of the small town of San Serif. He held the Mexican Inter-Continental belt for an unprecedented 7 years, from 1977–84. He also starred in several telenovelas, most notably Las esposas del Luchador and El Santo y sus Súper Amigos."
+        "text": "![El Vética t-shirt.](/media/bafkreigwomlluhpf5wdgtyuzes7wzkbjcpon55b5pvnr3cnrutxh2ls34y.gif)\n\n[](http://feedstore.muledesign.com/product/el-vética )\n                                                                                          [El Vética](http://feedstore.muledesign.com/product/el-v%C3%A9tica) t-shirt.\n\n> Celebrating the career of Mexico’s only typographer/luchador. El Vética, also known as El Kernudo, fought out of the small town of San Serif. He held the Mexican Inter-Continental belt for an unprecedented 7 years, from 1977–84. He also starred in several telenovelas, most notably Las esposas del Luchador and El Santo y sus Súper Amigos."
+      },
+      "coverImage": {
+        "url": "/media/bafkreigwomlluhpf5wdgtyuzes7wzkbjcpon55b5pvnr3cnrutxh2ls34y.gif",
+        "mimeType": "image/gif",
+        "size": 13900
       }
     },
     {
@@ -911,7 +1101,12 @@
       "textContent": "Unigrid by Massimo Vignelli for the National Park Services. See examples of the grid in action.",
       "content": {
         "$type": "site.standard.content.markdown",
-        "text": "[](http://www.flickr.com/photos/20745656@N00/3025357938/in/set-72157609012576999/ )\n                                                                                          [Unigrid](http://www.flickr.com/photos/20745656@N00/3025357938/in/set-72157609012576999/) by Massimo Vignelli for the National Park Services. See [examples](http://www.flickr.com/photos/20745656@N00/sets/72157609012576999/detail/) of the grid in action."
+        "text": "![Unigrid by Massimo Vignelli for the National Park Services. See examples of the…](/media/bafkreiacyhqtk6zynw5pb7vnzmjdnbtob5kjg7cei73j3koxxsqcs3mvfm.png)\n\n[](http://www.flickr.com/photos/20745656@N00/3025357938/in/set-72157609012576999/ )\n                                                                                          [Unigrid](http://www.flickr.com/photos/20745656@N00/3025357938/in/set-72157609012576999/) by Massimo Vignelli for the National Park Services. See [examples](http://www.flickr.com/photos/20745656@N00/sets/72157609012576999/detail/) of the grid in action."
+      },
+      "coverImage": {
+        "url": "/media/bafkreiacyhqtk6zynw5pb7vnzmjdnbtob5kjg7cei73j3koxxsqcs3mvfm.png",
+        "mimeType": "image/png",
+        "size": 414646
       }
     },
     {
@@ -927,7 +1122,12 @@
       "textContent": "FTBLL t-shirts by Blanka.",
       "content": {
         "$type": "site.standard.content.markdown",
-        "text": "[](http://www.blanka.co.uk/T-Shirts/FTBLL_T-SHRTS/ )\n                                                                                          [FTBLL](http://www.blanka.co.uk/T-Shirts/FTBLL_T-SHRTS/) t-shirts by Blanka."
+        "text": "![FTBLL t-shirts by Blanka.](/media/bafkreiend4jpc5acvqttcopbdq2egavh2tcdciymmvv5jcd6vvjhzlqnzm.jpg)\n\n[](http://www.blanka.co.uk/T-Shirts/FTBLL_T-SHRTS/ )\n                                                                                          [FTBLL](http://www.blanka.co.uk/T-Shirts/FTBLL_T-SHRTS/) t-shirts by Blanka."
+      },
+      "coverImage": {
+        "url": "/media/bafkreiend4jpc5acvqttcopbdq2egavh2tcdciymmvv5jcd6vvjhzlqnzm.jpg",
+        "mimeType": "image/jpeg",
+        "size": 155539
       }
     },
     {
@@ -943,7 +1143,12 @@
       "textContent": "Elevens from Gradiate. Elevens are a new range of T-Shirts celebrating hypothetical all-time best XI’s of various football clubs and countries. This England design features 11 classic players plus the one manager to bring that elusive trophy to the home of football.",
       "content": {
         "$type": "site.standard.content.markdown",
-        "text": "[](http://supermarkethq.com/designer/44/products )\n                                                                                          [Elevens](http://supermarkethq.com/designer/44/products) from Gradiate.\n\n> Elevens are a new range of T-Shirts celebrating hypothetical all-time best XI’s of various football clubs and countries. This England design features 11 classic players plus the one manager to bring that elusive trophy to the home of football."
+        "text": "![Elevens from Gradiate.](/media/bafkreiaz7blecleagwansljpyrojlqzv4itrelhm7k3z4pft6ulqzmxr2u.jpg)\n\n[](http://supermarkethq.com/designer/44/products )\n                                                                                          [Elevens](http://supermarkethq.com/designer/44/products) from Gradiate.\n\n> Elevens are a new range of T-Shirts celebrating hypothetical all-time best XI’s of various football clubs and countries. This England design features 11 classic players plus the one manager to bring that elusive trophy to the home of football."
+      },
+      "coverImage": {
+        "url": "/media/bafkreiaz7blecleagwansljpyrojlqzv4itrelhm7k3z4pft6ulqzmxr2u.jpg",
+        "mimeType": "image/jpeg",
+        "size": 24972
       }
     },
     {
@@ -959,7 +1164,12 @@
       "textContent": "Helbotica by Jonathon Yule.",
       "content": {
         "$type": "site.standard.content.markdown",
-        "text": "[](http://www.invdr.com/2006/12/font-bots/ )\n                                                                                          [Helbotica](http://www.invdr.com/2006/12/font-bots/) by Jonathon Yule."
+        "text": "![Helbotica by Jonathon Yule.](/media/bafkreid3gwhstfbvp5ycdshplmsfcet3drvnco4kphqmp7w7qv7gp6gfle.jpg)\n\n[](http://www.invdr.com/2006/12/font-bots/ )\n                                                                                          [Helbotica](http://www.invdr.com/2006/12/font-bots/) by Jonathon Yule."
+      },
+      "coverImage": {
+        "url": "/media/bafkreid3gwhstfbvp5ycdshplmsfcet3drvnco4kphqmp7w7qv7gp6gfle.jpg",
+        "mimeType": "image/jpeg",
+        "size": 190438
       }
     },
     {
@@ -975,7 +1185,12 @@
       "textContent": "Helvetica-tized by Micah Monserrat. I’ve been heavily into social media lately and decided to redesign logotypes for some of the sites I frequent…building them solely upon the Helvetica Neue typeface. Consider it an experiment in Helvetica.",
       "content": {
         "$type": "site.standard.content.markdown",
-        "text": "[](http://typemicah.com/index.php?/projects/helvetica-tized/ )\n                                                                                          [Helvetica-tized](http://typemicah.com/index.php?/projects/helvetica-tized/) by Micah Monserrat.\n\n> I’ve been heavily into social media lately and decided to redesign logotypes for some of the sites I frequent…building them solely upon the Helvetica Neue typeface. Consider it an experiment in Helvetica."
+        "text": "![Helvetica-tized by Micah Monserrat.](/media/bafkreiezg5tnzkzgjodlft224r4jo5xxiwdc54yisf5jtk2sup5s2xolem.jpg)\n\n[](http://typemicah.com/index.php?/projects/helvetica-tized/ )\n                                                                                          [Helvetica-tized](http://typemicah.com/index.php?/projects/helvetica-tized/) by Micah Monserrat.\n\n> I’ve been heavily into social media lately and decided to redesign logotypes for some of the sites I frequent…building them solely upon the Helvetica Neue typeface. Consider it an experiment in Helvetica."
+      },
+      "coverImage": {
+        "url": "/media/bafkreiezg5tnzkzgjodlft224r4jo5xxiwdc54yisf5jtk2sup5s2xolem.jpg",
+        "mimeType": "image/jpeg",
+        "size": 189965
       }
     },
     {
@@ -992,7 +1207,12 @@
       "textContent": "Helvetica T-Shirt. I wonder if it’s supposed to be ironic that it’s set in Arial.",
       "content": {
         "$type": "site.standard.content.markdown",
-        "text": "[](http://www.zazzle.com/helvetica_t_shirt-235854952847604973 )\n                                                                                          [Helvetica T-Shirt](http://www.zazzle.com/helvetica_t_shirt-235854952847604973). I wonder if it’s supposed to be ironic that it’s set in Arial."
+        "text": "![Helvetica T-Shirt. I wonder if it’s supposed to be ironic that it’s set in…](/media/bafkreiepbe3xcykmcwkc7m3zkspd6tx4b3wa5fhjm2l2e2w5fcni5mhj5i.jpg)\n\n[](http://www.zazzle.com/helvetica_t_shirt-235854952847604973 )\n                                                                                          [Helvetica T-Shirt](http://www.zazzle.com/helvetica_t_shirt-235854952847604973). I wonder if it’s supposed to be ironic that it’s set in Arial."
+      },
+      "coverImage": {
+        "url": "/media/bafkreiepbe3xcykmcwkc7m3zkspd6tx4b3wa5fhjm2l2e2w5fcni5mhj5i.jpg",
+        "mimeType": "image/jpeg",
+        "size": 26224
       }
     },
     {
@@ -1024,7 +1244,12 @@
       "textContent": "Fontstaches by agirlnamedtor",
       "content": {
         "$type": "site.standard.content.markdown",
-        "text": "[](http://torweeks.blogspot.com/2009/10/i-made-poster-for-you.html )\n                                                                                          [Fontstaches](http://torweeks.blogspot.com/2009/10/i-made-poster-for-you.html) by [agirlnamedtor](http://torweeks.blogspot.com/)"
+        "text": "![Fontstaches by agirlnamedtor](/media/bafkreigh6scgwvldqjap3pzpeipa344wuj7alb7bunqoxhze4mkb6kjt3y.jpg)\n\n[](http://torweeks.blogspot.com/2009/10/i-made-poster-for-you.html )\n                                                                                          [Fontstaches](http://torweeks.blogspot.com/2009/10/i-made-poster-for-you.html) by [agirlnamedtor](http://torweeks.blogspot.com/)"
+      },
+      "coverImage": {
+        "url": "/media/bafkreigh6scgwvldqjap3pzpeipa344wuj7alb7bunqoxhze4mkb6kjt3y.jpg",
+        "mimeType": "image/jpeg",
+        "size": 133549
       }
     },
     {
@@ -1040,7 +1265,12 @@
       "textContent": "Helvertical by Laser Bread",
       "content": {
         "$type": "site.standard.content.markdown",
-        "text": "[](http://www.flickr.com/photos/laserbread/3596411217/ )\n                                                                                          Helvertical by  [Laser Bread](http://flickr.com/photos/laserbread)"
+        "text": "![Helvertical by Laser Bread](/media/bafkreig2dl4gvjg7hld5h6yl3wulsdi3qs62vaj3jatdsulawowjttyy6e.jpg)\n\n[](http://www.flickr.com/photos/laserbread/3596411217/ )\n                                                                                          Helvertical by  [Laser Bread](http://flickr.com/photos/laserbread)"
+      },
+      "coverImage": {
+        "url": "/media/bafkreig2dl4gvjg7hld5h6yl3wulsdi3qs62vaj3jatdsulawowjttyy6e.jpg",
+        "mimeType": "image/jpeg",
+        "size": 34140
       }
     },
     {
@@ -1055,7 +1285,12 @@
       "textContent": "Helveticons Royalty-free vector icons, glyphs and symbols based on the Helvetica Bold typeface. Over 200 icons, available in 7 different formats.",
       "content": {
         "$type": "site.standard.content.markdown",
-        "text": "[](http://helveticons.ch )\n                                                                                          [Helveticons](http://helveticons.ch)\n\nRoyalty-free vector icons, glyphs and symbols based on the Helvetica Bold typeface. Over 200 icons, available in 7 different formats."
+        "text": "![Helveticons](/media/bafkreifoouaydbx54vumyq6jdffd7t6skw2cchyxew3atifdggrxjhmqdm.jpg)\n\n[](http://helveticons.ch )\n                                                                                          [Helveticons](http://helveticons.ch)\n\nRoyalty-free vector icons, glyphs and symbols based on the Helvetica Bold typeface. Over 200 icons, available in 7 different formats."
+      },
+      "coverImage": {
+        "url": "/media/bafkreifoouaydbx54vumyq6jdffd7t6skw2cchyxew3atifdggrxjhmqdm.jpg",
+        "mimeType": "image/jpeg",
+        "size": 82977
       }
     },
     {
@@ -1071,13 +1306,65 @@
       "textContent": "Helvetica the documentary by Gary Hustwit. You probably wouldn’t be here if you weren’t into the ubiquitous Swiss typeface. So, you’ve probably seen the documentary already, but it’s as good a place to start as any.",
       "content": {
         "$type": "site.standard.content.markdown",
-        "text": "[](http://www.helveticafilm.com/ )\n                                                                                          [Helvetica](http://www.helveticafilm.com/) the documentary by Gary Hustwit. You probably wouldn’t be here if you weren’t into the ubiquitous Swiss typeface. So, you’ve probably seen the documentary already, but it’s as good a place to start as any."
+        "text": "![Helvetica the documentary by Gary Hustwit. You probably wouldn’t be here if you…](/media/bafkreihcylk2h7wjwsct3cgqd62e5pt6qqfu2rawrm2f7wlnyggtn2bix4.jpg)\n\n[](http://www.helveticafilm.com/ )\n                                                                                          [Helvetica](http://www.helveticafilm.com/) the documentary by Gary Hustwit. You probably wouldn’t be here if you weren’t into the ubiquitous Swiss typeface. So, you’ve probably seen the documentary already, but it’s as good a place to start as any."
+      },
+      "coverImage": {
+        "url": "/media/bafkreihcylk2h7wjwsct3cgqd62e5pt6qqfu2rawrm2f7wlnyggtn2bix4.jpg",
+        "mimeType": "image/jpeg",
+        "size": 47538
       }
     }
   ],
   "images": {
+    "https://woodtuft.us-west.host.bsky.network/xrpc/com.atproto.sync.getBlob?did=did%3Aplc%3Akmzzlt5ohimetvnfima6dwx4&cid=bafkreifbyh6eu53w3muads3kygmnhqqj3l4knekwedsidtk3272qh6utwi": "/media/bafkreifbyh6eu53w3muads3kygmnhqqj3l4knekwedsidtk3272qh6utwi.jpg",
     "https://woodtuft.us-west.host.bsky.network/xrpc/com.atproto.sync.getBlob?did=did%3Aplc%3Akmzzlt5ohimetvnfima6dwx4&cid=bafkreieqwv33wuayy3zn3r35kixtbfea2nnar7wnorez4cvcovtjk7cfde": "/media/bafkreieqwv33wuayy3zn3r35kixtbfea2nnar7wnorez4cvcovtjk7cfde.png",
-    "https://woodtuft.us-west.host.bsky.network/xrpc/com.atproto.sync.getBlob?did=did%3Aplc%3Akmzzlt5ohimetvnfima6dwx4&cid=bafkreihcylk2h7wjwsct3cgqd62e5pt6qqfu2rawrm2f7wlnyggtn2bix4": "/media/bafkreihcylk2h7wjwsct3cgqd62e5pt6qqfu2rawrm2f7wlnyggtn2bix4.jpg",
-    "https://64.media.tumblr.com/f9f89270e9998ac997eede9ddfab6179/30b461af23a40dc9-73/s540x810/57e3d753d5fce3f62a316a2168b7cfada58f9925.jpg": "/media/157484351e4128e2395f.jpg"
+    "https://woodtuft.us-west.host.bsky.network/xrpc/com.atproto.sync.getBlob?did=did%3Aplc%3Akmzzlt5ohimetvnfima6dwx4&cid=bafkreieeesoehgwawz344pwxy3itxtpkikduyfvjf4uzwpkypipqx7lt7i": "/media/bafkreieeesoehgwawz344pwxy3itxtpkikduyfvjf4uzwpkypipqx7lt7i.jpg",
+    "https://woodtuft.us-west.host.bsky.network/xrpc/com.atproto.sync.getBlob?did=did%3Aplc%3Akmzzlt5ohimetvnfima6dwx4&cid=bafkreigdzsvboh72muhh3cvx3xe3auclcx2r425636h2ifqovczjjkmmra": "/media/bafkreigdzsvboh72muhh3cvx3xe3auclcx2r425636h2ifqovczjjkmmra.jpg",
+    "https://woodtuft.us-west.host.bsky.network/xrpc/com.atproto.sync.getBlob?did=did%3Aplc%3Akmzzlt5ohimetvnfima6dwx4&cid=bafkreici7r5amd3kqkxuwvvha55l6txmtxxuihif3si6rgjb74yxt4fgyi": "/media/bafkreici7r5amd3kqkxuwvvha55l6txmtxxuihif3si6rgjb74yxt4fgyi.png",
+    "https://woodtuft.us-west.host.bsky.network/xrpc/com.atproto.sync.getBlob?did=did%3Aplc%3Akmzzlt5ohimetvnfima6dwx4&cid=bafkreicmg6yibwuyimcs5nqepgccom5l2g3xgmlsr5quk62pjolya7cvhy": "/media/bafkreicmg6yibwuyimcs5nqepgccom5l2g3xgmlsr5quk62pjolya7cvhy.jpg",
+    "https://woodtuft.us-west.host.bsky.network/xrpc/com.atproto.sync.getBlob?did=did%3Aplc%3Akmzzlt5ohimetvnfima6dwx4&cid=bafkreibzbkcvwfe5r4hhv5cweupscft6n4fddhzugchrgzrakdezwdhy7q": "/media/bafkreibzbkcvwfe5r4hhv5cweupscft6n4fddhzugchrgzrakdezwdhy7q.jpg",
+    "https://woodtuft.us-west.host.bsky.network/xrpc/com.atproto.sync.getBlob?did=did%3Aplc%3Akmzzlt5ohimetvnfima6dwx4&cid=bafkreif75fa55ja2fxw4kv2ds43zi7ulep6iz4gcuiiwbtiigcs73muire": "/media/bafkreif75fa55ja2fxw4kv2ds43zi7ulep6iz4gcuiiwbtiigcs73muire.jpg",
+    "https://woodtuft.us-west.host.bsky.network/xrpc/com.atproto.sync.getBlob?did=did%3Aplc%3Akmzzlt5ohimetvnfima6dwx4&cid=bafkreihokel5k4dwqfo5bhojsotwus6lt4ifoypfxm6tne4fqa56xyz35a": "/media/bafkreihokel5k4dwqfo5bhojsotwus6lt4ifoypfxm6tne4fqa56xyz35a.jpg",
+    "https://woodtuft.us-west.host.bsky.network/xrpc/com.atproto.sync.getBlob?did=did%3Aplc%3Akmzzlt5ohimetvnfima6dwx4&cid=bafkreidnswdbjybbw6xrtjuqaayvv6adktjjwcz3s7il74m6bkcxpx2f6a": "/media/bafkreidnswdbjybbw6xrtjuqaayvv6adktjjwcz3s7il74m6bkcxpx2f6a.jpg",
+    "https://woodtuft.us-west.host.bsky.network/xrpc/com.atproto.sync.getBlob?did=did%3Aplc%3Akmzzlt5ohimetvnfima6dwx4&cid=bafkreiaj6zgs5tlydkmu2qmncbnhlh6ctm2c77kgoqv4zqjx3p5k6hmtxe": "/media/bafkreiaj6zgs5tlydkmu2qmncbnhlh6ctm2c77kgoqv4zqjx3p5k6hmtxe.jpg",
+    "https://woodtuft.us-west.host.bsky.network/xrpc/com.atproto.sync.getBlob?did=did%3Aplc%3Akmzzlt5ohimetvnfima6dwx4&cid=bafkreifm7cxp6hwgzsn5bsqysya5daqa3m4d6polf2zexywpx27mcvw2zu": "/media/bafkreifm7cxp6hwgzsn5bsqysya5daqa3m4d6polf2zexywpx27mcvw2zu.jpg",
+    "https://woodtuft.us-west.host.bsky.network/xrpc/com.atproto.sync.getBlob?did=did%3Aplc%3Akmzzlt5ohimetvnfima6dwx4&cid=bafkreiaehiiw3lowubauigrr4xeqjwvmy3fj4bqmxi3mwlvu2byxjjd2pq": "/media/bafkreiaehiiw3lowubauigrr4xeqjwvmy3fj4bqmxi3mwlvu2byxjjd2pq.jpg",
+    "https://woodtuft.us-west.host.bsky.network/xrpc/com.atproto.sync.getBlob?did=did%3Aplc%3Akmzzlt5ohimetvnfima6dwx4&cid=bafkreihzys7wuwuay24shghnacii5gkjav4frrvxl4ualmvxmx7sbyvraa": "/media/bafkreihzys7wuwuay24shghnacii5gkjav4frrvxl4ualmvxmx7sbyvraa.jpg",
+    "https://woodtuft.us-west.host.bsky.network/xrpc/com.atproto.sync.getBlob?did=did%3Aplc%3Akmzzlt5ohimetvnfima6dwx4&cid=bafkreigeqr4wrve7kqqmwyevfdaeljoomxatxdtbgckdk26qpilkwwsnau": "/media/bafkreigeqr4wrve7kqqmwyevfdaeljoomxatxdtbgckdk26qpilkwwsnau.jpg",
+    "https://woodtuft.us-west.host.bsky.network/xrpc/com.atproto.sync.getBlob?did=did%3Aplc%3Akmzzlt5ohimetvnfima6dwx4&cid=bafkreif7oduihskyh3y77lhtkre7lldlwjl2usd5gqc6fysctdzbjyp7ka": "/media/bafkreif7oduihskyh3y77lhtkre7lldlwjl2usd5gqc6fysctdzbjyp7ka.jpg",
+    "https://woodtuft.us-west.host.bsky.network/xrpc/com.atproto.sync.getBlob?did=did%3Aplc%3Akmzzlt5ohimetvnfima6dwx4&cid=bafkreiekqz5uddb7z4suungry63xudybtx5ltc5tj5jugjnib36ypg7lji": "/media/bafkreiekqz5uddb7z4suungry63xudybtx5ltc5tj5jugjnib36ypg7lji.png",
+    "https://woodtuft.us-west.host.bsky.network/xrpc/com.atproto.sync.getBlob?did=did%3Aplc%3Akmzzlt5ohimetvnfima6dwx4&cid=bafkreid2kl4q6qpa7ibrbotlfdrtqx3fkutemrrfuaddco4yagh2u54vau": "/media/bafkreid2kl4q6qpa7ibrbotlfdrtqx3fkutemrrfuaddco4yagh2u54vau.jpg",
+    "https://woodtuft.us-west.host.bsky.network/xrpc/com.atproto.sync.getBlob?did=did%3Aplc%3Akmzzlt5ohimetvnfima6dwx4&cid=bafkreib2dury33pmgr2tben2fvq7e2kskeysmf3czjvqiy54ajcqs3xniy": "/media/bafkreib2dury33pmgr2tben2fvq7e2kskeysmf3czjvqiy54ajcqs3xniy.jpg",
+    "https://woodtuft.us-west.host.bsky.network/xrpc/com.atproto.sync.getBlob?did=did%3Aplc%3Akmzzlt5ohimetvnfima6dwx4&cid=bafkreidmwgzun4dmisadfhbncrluyqj4uo4ehuhj7sknsks2bm423ddczy": "/media/bafkreidmwgzun4dmisadfhbncrluyqj4uo4ehuhj7sknsks2bm423ddczy.jpg",
+    "https://woodtuft.us-west.host.bsky.network/xrpc/com.atproto.sync.getBlob?did=did%3Aplc%3Akmzzlt5ohimetvnfima6dwx4&cid=bafkreiaiiw6gg6gaomo6b2cmgw4kxfn35ha5wacarxjtw7bwxx2oqssq7u": "/media/bafkreiaiiw6gg6gaomo6b2cmgw4kxfn35ha5wacarxjtw7bwxx2oqssq7u.png",
+    "https://woodtuft.us-west.host.bsky.network/xrpc/com.atproto.sync.getBlob?did=did%3Aplc%3Akmzzlt5ohimetvnfima6dwx4&cid=bafkreiapuki437vus4qaec2nobaf4ed5rcdnjolgj7cwanqabpcqm5mizi": "/media/bafkreiapuki437vus4qaec2nobaf4ed5rcdnjolgj7cwanqabpcqm5mizi.jpg",
+    "https://woodtuft.us-west.host.bsky.network/xrpc/com.atproto.sync.getBlob?did=did%3Aplc%3Akmzzlt5ohimetvnfima6dwx4&cid=bafkreiamn7damgqozju644uulqjplbkpt4o555fc7ptxxe7e3dnjseyxa4": "/media/bafkreiamn7damgqozju644uulqjplbkpt4o555fc7ptxxe7e3dnjseyxa4.jpg",
+    "https://woodtuft.us-west.host.bsky.network/xrpc/com.atproto.sync.getBlob?did=did%3Aplc%3Akmzzlt5ohimetvnfima6dwx4&cid=bafkreihxorrstvkhqcvgkigtgmvb5qmhfxzv7w5hnxwqyrxa52nhfzc65y": "/media/bafkreihxorrstvkhqcvgkigtgmvb5qmhfxzv7w5hnxwqyrxa52nhfzc65y.jpg",
+    "https://woodtuft.us-west.host.bsky.network/xrpc/com.atproto.sync.getBlob?did=did%3Aplc%3Akmzzlt5ohimetvnfima6dwx4&cid=bafkreiapwgmy6wtt2z7f36eorihyddydmn27qpqupqngtmzuujqec5lfgq": "/media/bafkreiapwgmy6wtt2z7f36eorihyddydmn27qpqupqngtmzuujqec5lfgq.jpg",
+    "https://woodtuft.us-west.host.bsky.network/xrpc/com.atproto.sync.getBlob?did=did%3Aplc%3Akmzzlt5ohimetvnfima6dwx4&cid=bafkreic3d3bxpznvyeij4wkfihuhd5jwpen6anzdbziedmv4kjsfylj6yq": "/media/bafkreic3d3bxpznvyeij4wkfihuhd5jwpen6anzdbziedmv4kjsfylj6yq.jpg",
+    "https://woodtuft.us-west.host.bsky.network/xrpc/com.atproto.sync.getBlob?did=did%3Aplc%3Akmzzlt5ohimetvnfima6dwx4&cid=bafkreicbvm4ovsalnwg7mtr5cjmoxc6zkowr2ctvu5u5cl23naurutugny": "/media/bafkreicbvm4ovsalnwg7mtr5cjmoxc6zkowr2ctvu5u5cl23naurutugny.jpg",
+    "https://woodtuft.us-west.host.bsky.network/xrpc/com.atproto.sync.getBlob?did=did%3Aplc%3Akmzzlt5ohimetvnfima6dwx4&cid=bafkreidbno6zq7zsglqonugsgqdx5nyie64oohjcdaygk2lpkddk2zq42q": "/media/bafkreidbno6zq7zsglqonugsgqdx5nyie64oohjcdaygk2lpkddk2zq42q.jpg",
+    "https://woodtuft.us-west.host.bsky.network/xrpc/com.atproto.sync.getBlob?did=did%3Aplc%3Akmzzlt5ohimetvnfima6dwx4&cid=bafkreiek4b4v3bviefgg4fhklc7pczxqhvtx7rc3354wj7j753lkcsnd6i": "/media/bafkreiek4b4v3bviefgg4fhklc7pczxqhvtx7rc3354wj7j753lkcsnd6i.png",
+    "https://woodtuft.us-west.host.bsky.network/xrpc/com.atproto.sync.getBlob?did=did%3Aplc%3Akmzzlt5ohimetvnfima6dwx4&cid=bafkreieenwnu7lpj4u2yeq6rh6rhlan3z5jzmmveo6aurhwwtqbrdht2bi": "/media/bafkreieenwnu7lpj4u2yeq6rh6rhlan3z5jzmmveo6aurhwwtqbrdht2bi.jpg",
+    "https://woodtuft.us-west.host.bsky.network/xrpc/com.atproto.sync.getBlob?did=did%3Aplc%3Akmzzlt5ohimetvnfima6dwx4&cid=bafkreihbqihpkrxs4hp7pqgn26bwa7qq3cld5v3u6jycpn5vqhvfccj2wi": "/media/bafkreihbqihpkrxs4hp7pqgn26bwa7qq3cld5v3u6jycpn5vqhvfccj2wi.gif",
+    "https://woodtuft.us-west.host.bsky.network/xrpc/com.atproto.sync.getBlob?did=did%3Aplc%3Akmzzlt5ohimetvnfima6dwx4&cid=bafkreifrpz7e6knnk6tdkhkhrr5tet7h5oltgnbbwrqhkt6b33ihs7itee": "/media/bafkreifrpz7e6knnk6tdkhkhrr5tet7h5oltgnbbwrqhkt6b33ihs7itee.jpg",
+    "https://woodtuft.us-west.host.bsky.network/xrpc/com.atproto.sync.getBlob?did=did%3Aplc%3Akmzzlt5ohimetvnfima6dwx4&cid=bafkreihxqzni35rywxewdap6hvtqqvn7r52mpzeo2uxpqcnwbifuptyvyu": "/media/bafkreihxqzni35rywxewdap6hvtqqvn7r52mpzeo2uxpqcnwbifuptyvyu.jpg",
+    "https://woodtuft.us-west.host.bsky.network/xrpc/com.atproto.sync.getBlob?did=did%3Aplc%3Akmzzlt5ohimetvnfima6dwx4&cid=bafkreicylxalsyxhvqbvzb4ubmpxhycuqcbwlinptmwse3oymjyeowx75e": "/media/bafkreicylxalsyxhvqbvzb4ubmpxhycuqcbwlinptmwse3oymjyeowx75e.jpg",
+    "https://woodtuft.us-west.host.bsky.network/xrpc/com.atproto.sync.getBlob?did=did%3Aplc%3Akmzzlt5ohimetvnfima6dwx4&cid=bafkreih4mcxif5g6abbnwo2lzyjrn6n3az72ke2gbefmecfcruf56ap6ya": "/media/bafkreih4mcxif5g6abbnwo2lzyjrn6n3az72ke2gbefmecfcruf56ap6ya.jpg",
+    "https://woodtuft.us-west.host.bsky.network/xrpc/com.atproto.sync.getBlob?did=did%3Aplc%3Akmzzlt5ohimetvnfima6dwx4&cid=bafkreifsaij4tbugomna7utu5wyae2ubeadjhwjvn2ippxuujx2knlrhyy": "/media/bafkreifsaij4tbugomna7utu5wyae2ubeadjhwjvn2ippxuujx2knlrhyy.jpg",
+    "https://woodtuft.us-west.host.bsky.network/xrpc/com.atproto.sync.getBlob?did=did%3Aplc%3Akmzzlt5ohimetvnfima6dwx4&cid=bafkreieqbpxgx6hpja4bjn53rkfopygrva4dtcrcresksyb3qk33ru4zhm": "/media/bafkreieqbpxgx6hpja4bjn53rkfopygrva4dtcrcresksyb3qk33ru4zhm.png",
+    "https://woodtuft.us-west.host.bsky.network/xrpc/com.atproto.sync.getBlob?did=did%3Aplc%3Akmzzlt5ohimetvnfima6dwx4&cid=bafkreigj7wofpquadtanrchtsi3qe5kw47wx6m2axv6wvgjaxmi7vqyecm": "/media/bafkreigj7wofpquadtanrchtsi3qe5kw47wx6m2axv6wvgjaxmi7vqyecm.jpg",
+    "https://woodtuft.us-west.host.bsky.network/xrpc/com.atproto.sync.getBlob?did=did%3Aplc%3Akmzzlt5ohimetvnfima6dwx4&cid=bafkreibfrsvq3chulvzlsete3zebaqwg2jlzslsfdxihojg5cnyqt2dykm": "/media/bafkreibfrsvq3chulvzlsete3zebaqwg2jlzslsfdxihojg5cnyqt2dykm.jpg",
+    "https://woodtuft.us-west.host.bsky.network/xrpc/com.atproto.sync.getBlob?did=did%3Aplc%3Akmzzlt5ohimetvnfima6dwx4&cid=bafkreigwomlluhpf5wdgtyuzes7wzkbjcpon55b5pvnr3cnrutxh2ls34y": "/media/bafkreigwomlluhpf5wdgtyuzes7wzkbjcpon55b5pvnr3cnrutxh2ls34y.gif",
+    "https://woodtuft.us-west.host.bsky.network/xrpc/com.atproto.sync.getBlob?did=did%3Aplc%3Akmzzlt5ohimetvnfima6dwx4&cid=bafkreiacyhqtk6zynw5pb7vnzmjdnbtob5kjg7cei73j3koxxsqcs3mvfm": "/media/bafkreiacyhqtk6zynw5pb7vnzmjdnbtob5kjg7cei73j3koxxsqcs3mvfm.png",
+    "https://woodtuft.us-west.host.bsky.network/xrpc/com.atproto.sync.getBlob?did=did%3Aplc%3Akmzzlt5ohimetvnfima6dwx4&cid=bafkreiend4jpc5acvqttcopbdq2egavh2tcdciymmvv5jcd6vvjhzlqnzm": "/media/bafkreiend4jpc5acvqttcopbdq2egavh2tcdciymmvv5jcd6vvjhzlqnzm.jpg",
+    "https://woodtuft.us-west.host.bsky.network/xrpc/com.atproto.sync.getBlob?did=did%3Aplc%3Akmzzlt5ohimetvnfima6dwx4&cid=bafkreiaz7blecleagwansljpyrojlqzv4itrelhm7k3z4pft6ulqzmxr2u": "/media/bafkreiaz7blecleagwansljpyrojlqzv4itrelhm7k3z4pft6ulqzmxr2u.jpg",
+    "https://woodtuft.us-west.host.bsky.network/xrpc/com.atproto.sync.getBlob?did=did%3Aplc%3Akmzzlt5ohimetvnfima6dwx4&cid=bafkreid3gwhstfbvp5ycdshplmsfcet3drvnco4kphqmp7w7qv7gp6gfle": "/media/bafkreid3gwhstfbvp5ycdshplmsfcet3drvnco4kphqmp7w7qv7gp6gfle.jpg",
+    "https://woodtuft.us-west.host.bsky.network/xrpc/com.atproto.sync.getBlob?did=did%3Aplc%3Akmzzlt5ohimetvnfima6dwx4&cid=bafkreiezg5tnzkzgjodlft224r4jo5xxiwdc54yisf5jtk2sup5s2xolem": "/media/bafkreiezg5tnzkzgjodlft224r4jo5xxiwdc54yisf5jtk2sup5s2xolem.jpg",
+    "https://woodtuft.us-west.host.bsky.network/xrpc/com.atproto.sync.getBlob?did=did%3Aplc%3Akmzzlt5ohimetvnfima6dwx4&cid=bafkreiepbe3xcykmcwkc7m3zkspd6tx4b3wa5fhjm2l2e2w5fcni5mhj5i": "/media/bafkreiepbe3xcykmcwkc7m3zkspd6tx4b3wa5fhjm2l2e2w5fcni5mhj5i.jpg",
+    "https://woodtuft.us-west.host.bsky.network/xrpc/com.atproto.sync.getBlob?did=did%3Aplc%3Akmzzlt5ohimetvnfima6dwx4&cid=bafkreigh6scgwvldqjap3pzpeipa344wuj7alb7bunqoxhze4mkb6kjt3y": "/media/bafkreigh6scgwvldqjap3pzpeipa344wuj7alb7bunqoxhze4mkb6kjt3y.jpg",
+    "https://woodtuft.us-west.host.bsky.network/xrpc/com.atproto.sync.getBlob?did=did%3Aplc%3Akmzzlt5ohimetvnfima6dwx4&cid=bafkreig2dl4gvjg7hld5h6yl3wulsdi3qs62vaj3jatdsulawowjttyy6e": "/media/bafkreig2dl4gvjg7hld5h6yl3wulsdi3qs62vaj3jatdsulawowjttyy6e.jpg",
+    "https://woodtuft.us-west.host.bsky.network/xrpc/com.atproto.sync.getBlob?did=did%3Aplc%3Akmzzlt5ohimetvnfima6dwx4&cid=bafkreifoouaydbx54vumyq6jdffd7t6skw2cchyxew3atifdggrxjhmqdm": "/media/bafkreifoouaydbx54vumyq6jdffd7t6skw2cchyxew3atifdggrxjhmqdm.jpg",
+    "https://woodtuft.us-west.host.bsky.network/xrpc/com.atproto.sync.getBlob?did=did%3Aplc%3Akmzzlt5ohimetvnfima6dwx4&cid=bafkreihcylk2h7wjwsct3cgqd62e5pt6qqfu2rawrm2f7wlnyggtn2bix4": "/media/bafkreihcylk2h7wjwsct3cgqd62e5pt6qqfu2rawrm2f7wlnyggtn2bix4.jpg"
   }
 }
